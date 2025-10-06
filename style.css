@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Poppins', sans-serif;
+  }
+
+body {
+background: #0d0d0d;
+color: #fff;
+line-height: 1.6;
+}
+
+header {
+position: fixed;
+width: 100%;
+top: 0;
+left: 0;
+background: rgba(0, 0, 0, 0.85);
+backdrop-filter: blur(10px);
+z-index: 99;
+padding: 1rem 2rem;
+box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 1.8rem;
+}
+
+nav a {
+color: #ccc;
+text-decoration: none;
+font-size: 0.95rem;
+text-transform: uppercase;
+letter-spacing: 1.2px;
+position: relative;
+transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+color: #00bfff;
+}
+
+nav a::after {
+content: '';
+position: absolute;
+left: 0;
+bottom: -6px;
+width: 0;
+height: 2px;
+background: #00bfff;
+transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+width: 100%;
+}
+
+section.home {
+min-height: 100vh;
+display: flex;
+align-items: center;
+justify-content: center;
+flex-wrap: wrap;
+padding: 100px 5%;
+gap: 2.8rem;
+}
+
+.home-img img {
+border-radius: 50%;
+border: 3px solid #00bfff;
+object-fit: cover;
+box-shadow: 0 0 20px rgba(0, 191, 255, 0.4);
+transition: all 0.4s ease;
+max-width: 250px;
+}
+
+.home-img img:hover {
+transform: scale(1.05);
+box-shadow: 0 0 35px rgba(0, 191, 255, 0.8);
+}
+
+.home-content {
+max-width: 520px;
+}
+
+.home-content h1 {
+font-size: 2.4rem;
+margin-bottom: 12px;
+}
+
+.home-content h1 span {
+color: #00bfff;
+}
+
+.typing-text {
+font-size: 1.4rem;
+margin-bottom: 8px;
+}
+
+.typing-text span {
+color: #00bfff;
+}
+
+.home-content p {
+margin-bottom: 20px;
+color: #bbb;
+}
+
+.social-icons {
+display: flex;
+gap: 15px;
+margin-bottom: 20px;
+}
+
+.social-icons a {
+color: #00bfff;
+font-size: 1.4rem;
+transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+color: #fff;
+transform: scale(1.15);
+}
+
+.btn {
+display: inline-block;
+padding: 10px 22px;
+background: #00bfff;
+color: white;
+border-radius: 25px;
+text-decoration: none;
+font-weight: 600;
+transition: all 0.3s ease;
+}
+
+.btn:hover {
+background: #0099cc;
+transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+section.home {
+flex-direction: column;
+text-align: center;
+}
+
+.home-content {
+margin-top: 25px;
+}
+
+.home-img img {
+height: 190px;
+width: 190px;
+}
+}
+
